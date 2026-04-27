@@ -1,4 +1,4 @@
--- BTTH3: Báo cáo doanh thu và thống kê
+
 
 -- 1. Tổng doanh thu (chỉ tính đơn completed)
 SELECT SUM(total_price) AS tong_doanh_thu
